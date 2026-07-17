@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Brands — Delta Heritage Digital</title>
+    <meta name="description" content="Explore the complete beverage portfolio of Delta Corporation Zimbabwe — from iconic Castle Lager to traditional Chibuku sorghum beer and world-class sparkling beverages.">
+    <meta name="theme-color" content="#1B2A4A">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Delta Heritage">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Our Brands — Delta Heritage Digital">
+    <meta property="og:description" content="Explore the complete beverage portfolio of Delta Corporation Zimbabwe.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://placehold.co/32x32/1B2A4A/c9a96e?text=D">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://placehold.co/192x192/1B2A4A/c9a96e?text=D">
+    <link rel="apple-touch-icon" href="https://placehold.co/180x180/1B2A4A/c9a96e?text=D">
+</head>
+<body>
+
+    <!-- Age Gate -->
+    <div class="age-gate" id="ageGate">
+        <div class="age-gate__inner">
+            <img src="https://delta.co.zw/wp-content/uploads/2024/05/deltalogo.png" alt="Delta Corporation" class="age-gate__logo">
+            <h2 class="age-gate__title">Are You Of Legal Drinking Age?</h2>
+            <p class="age-gate__text">You must be of legal drinking age in your country to enter this site.</p>
+            <div class="age-gate__actions">
+                <button class="btn btn--primary" id="ageEnter">Yes, I Am</button>
+                <button class="btn btn--outline" id="ageExit">No, I'm Not</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar__inner container--wide">
+            <a href="home.html" class="navbar__logo">
+                <img src="https://delta.co.zw/wp-content/uploads/2024/06/Delta-Logo1.png" alt="Delta Corporation" class="navbar__logo-img">
+            </a>
+            <ul class="navbar__links">
+                <li><a href="home.html" class="navbar__link">Home</a></li>
+                <li><a href="brands.html" class="navbar__link active">Brands</a></li>
+                <li><a href="heritage.html" class="navbar__link">Heritage</a></li>
+                <li><a href="experience.html" class="navbar__link">Experience</a></li>
+                <li><a href="recipes.html" class="navbar__link">Recipes</a></li>
+                <li><a href="gallery.html" class="navbar__link">Gallery</a></li>
+                <li><a href="contact.html" class="navbar__link">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn--primary navbar__cta">Get in Touch</a>
+            <span class="navbar__age">18+</span>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="home.html" class="mobile-nav__link">Home</a>
+        <a href="brands.html" class="mobile-nav__link active">Brands</a>
+        <a href="heritage.html" class="mobile-nav__link">Heritage</a>
+        <a href="experience.html" class="mobile-nav__link">Experience</a>
+        <a href="recipes.html" class="mobile-nav__link">Recipes</a>
+        <a href="gallery.html" class="mobile-nav__link">Gallery</a>
+        <a href="contact.html" class="mobile-nav__link">Contact</a>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero__bg">
+            <img src="https://placehold.co/1920x1080/1B2A4A/c9a96e?text=Delta+brands" alt="Delta brands" loading="eager" width="1920" height="1080">
+            <div class="page-hero__overlay"></div>
+        </div>
+        <div class="page-hero__content container">
+            <p class="page-hero__eyebrow reveal">The Collection</p>
+            <h1 class="page-hero__title reveal"><em>Our Brands</em></h1>
+            <p class="page-hero__subtitle reveal">From the timeless Castle Lager to the authentic Chibuku sorghum beer, our portfolio spans every occasion.</p>
+            <div class="page-hero__actions reveal">
+                <a href="#local-lagers" class="btn btn--primary">Explore Brands <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- CATEGORY 1: LOCAL LAGERS -->
+        <section class="collection" id="local-lagers" style="background: var(--white);">
+            <div class="container">
+                <div class="collection__header reveal">
+                    <span class="section-eyebrow">Classic Lagers</span>
+                    <h2 class="section-title section-title--large">Local Lagers</h2>
+                    <div class="gold-line gold-line--center"></div>
+                    <p class="section-subtitle">The backbone of Zimbabwean social life — seven iconic brews crafted with pride, heritage, and unwavering quality.</p>
+                </div>
+            </div>
+            <div class="collection__grid reveal-stagger">
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Castle+Lager" alt="Castle Lager" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Castle Lager</span>
+                        <span class="collection__item-desc">Premium Lager &middot; The Undisputed King</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Golden+Pilsener" alt="Golden Pilsener" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Golden Pilsener</span>
+                        <span class="collection__item-desc">Crisp &amp; Golden &middot; Zimbabwe's Sunshine</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Eagle+Lager" alt="Eagle Lager" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Eagle Lager</span>
+                        <span class="collection__item-desc">Easy-drinking &middot; Smooth Finish</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Zambezi+Lager" alt="Zambezi Lager" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Zambezi Lager</span>
+                        <span class="collection__item-desc">Golden Lager &middot; Crisp &amp; Bold</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Lion+Lager" alt="Lion Lager" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Lion Lager</span>
+                        <span class="collection__item-desc">Heritage Lager &middot; Since 1898</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Castle+Milk+Stout" alt="Castle Milk Stout" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Castle Milk Stout</span>
+                        <span class="collection__item-desc">Rich Stout &middot; Smooth &amp; Creamy</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Carling+Black+Label" alt="Carling Black Label" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Carling Black Label</span>
+                        <span class="collection__item-desc">Strong Lager &middot; Rich &amp; Full-flavoured</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="gold-line gold-line--center" style="margin: 0 auto;"></div>
+
+        <!-- CATEGORY 2: SORGHUM BEER -->
+        <section class="collection" id="sorghum-beer" style="background: var(--gray-50);">
+            <div class="container">
+                <div class="collection__header reveal">
+                    <span class="section-eyebrow">Tradition in Every Sip</span>
+                    <h2 class="section-title section-title--large">Sorghum Beer</h2>
+                    <div class="gold-line gold-line--center"></div>
+                    <p class="section-subtitle">Rooted in African tradition, our sorghum beers carry centuries of heritage in every bottle — authentic, natural, and deeply connected to community.</p>
+                </div>
+            </div>
+            <div class="collection__grid reveal-stagger" style="grid-template-columns: repeat(2, 1fr); max-width: 860px; margin: 0 auto;">
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Chibuku" alt="Chibuku" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Chibuku</span>
+                        <span class="collection__item-desc">Africa's Iconic Opaque Brew &middot; Tradition in a Bottle</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Chibuku+Super" alt="Chibuku Super" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Chibuku Super</span>
+                        <span class="collection__item-desc">A Premium Sorghum Experience</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="gold-line gold-line--center" style="margin: 0 auto;"></div>
+
+        <!-- CATEGORY 3: SPARKLING BEVERAGES -->
+        <section class="collection" id="sparkling-beverages" style="background: var(--white);">
+            <div class="container">
+                <div class="collection__header reveal">
+                    <span class="section-eyebrow">Sparkling Refreshment</span>
+                    <h2 class="section-title section-title--large">Sparkling Beverages</h2>
+                    <div class="gold-line gold-line--center"></div>
+                    <p class="section-subtitle">The world's most loved sparkling brands, bottled locally with the same great taste that has quenched thirsts for generations.</p>
+                </div>
+            </div>
+            <div class="collection__grid reveal-stagger" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Coca-Cola" alt="Coca-Cola" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Coca-Cola</span>
+                        <span class="collection__item-desc">The World's Favourite Drink</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Fanta" alt="Fanta" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Fanta</span>
+                        <span class="collection__item-desc">Bold Flavour, Bright Personality</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Sprite" alt="Sprite" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Sprite</span>
+                        <span class="collection__item-desc">Thirst Quenching Clarity</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Sparletta" alt="Sparletta" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Sparletta</span>
+                        <span class="collection__item-desc">Zimbabwe's Own Sparkling Taste</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="gold-line gold-line--center" style="margin: 0 auto;"></div>
+
+        <!-- CATEGORY 4: FRANCHISE LAGERS -->
+        <section class="collection" id="franchise-lagers" style="background: var(--gray-50);">
+            <div class="container">
+                <div class="collection__header reveal">
+                    <span class="section-eyebrow">International Quality</span>
+                    <h2 class="section-title section-title--large">Franchise Lagers</h2>
+                    <div class="gold-line gold-line--center"></div>
+                    <p class="section-subtitle">Global brands brewed with the same commitment to excellence — international standards meeting local pride.</p>
+                </div>
+            </div>
+            <div class="collection__grid reveal-stagger" style="grid-template-columns: repeat(2, 1fr); max-width: 860px; margin: 0 auto;">
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Heineken" alt="Heineken" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Heineken</span>
+                        <span class="collection__item-desc">The World's Most Popular Premium Lager</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Miller+Genuine+Draft" alt="Miller Genuine Draft" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Miller Genuine Draft</span>
+                        <span class="collection__item-desc">Cold Filtered, Smooth Taste</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter" id="contact">
+            <div class="container--narrow">
+                <div class="reveal">
+                    <span class="section-eyebrow" style="text-align:center; display:block;">Stay Connected</span>
+                    <h2 class="section-title" style="text-align:center;">Join the Legacy</h2>
+                    <div class="gold-line gold-line--center"></div>
+                    <p class="section-subtitle" style="text-align:center; margin: 0 auto;">Register to receive the latest news, events, and stories from Delta Corporation Zimbabwe.</p>
+                    <form class="newsletter__form" id="newsletterForm">
+                        <input type="email" class="newsletter__input" placeholder="Enter your email address" required aria-label="Email address">
+                        <button type="submit" class="newsletter__submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                    <div class="newsletter__success" id="newsletterSuccess">
+                        <i class="fas fa-check-circle"></i> Thank you for subscribing.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="https://delta.co.zw/wp-content/uploads/2024/06/Delta-Logo1-gold.png" alt="Delta Corporation" class="navbar__logo-img" style="height:32px; margin-bottom:1.5rem;">
+          <p>Delta Corporation Limited is an integrated beverage company with a diverse portfolio of local and international brands. The future is in our brands.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/deltacorpinthecommunity" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com/deltacorpzim" aria-label="Twitter" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/channel/UCU0TE7qocuJbGeyqLD6CJ_A" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.linkedin.com/company/delta-beverages-pvt-ltd" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="heritage.html">Heritage</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Investors</h4>
+          <ul>
+            <li><a href="#">Corporate Governance</a></li>
+            <li><a href="#">Annual Report 2025</a></li>
+            <li><a href="#">Annual Report 2024</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Sable House, Borrowdale, Harare</li>
+            <li><i class="fas fa-phone"></i> +263-4-883865</li>
+            <li><i class="fas fa-envelope"></i> info@delta.co.zw</li>
+            <li><i class="fas fa-globe"></i> <a href="https://delta.co.zw" target="_blank" rel="noopener">delta.co.zw</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Delta Corporation Limited. All rights reserved.</p>
+        <p><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose"><i class="fas fa-times"></i></button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="Preview">
+  </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

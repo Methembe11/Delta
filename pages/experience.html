@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience — Delta Corporation Zimbabwe</title>
+    <meta name="description" content="Discover the brewing process behind Delta Corporation Zimbabwe — from locally sourced grain to the glass in your hand. Over a century of craftsmanship and community.">
+    <meta name="theme-color" content="#1B2A4A">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Delta Heritage">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Experience — Delta Corporation Zimbabwe">
+    <meta property="og:description" content="From grain to glass — the brewing process behind Delta Corporation Zimbabwe.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://placehold.co/32x32/1B2A4A/c9a96e?text=D">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://placehold.co/192x192/1B2A4A/c9a96e?text=D">
+    <link rel="apple-touch-icon" href="https://placehold.co/180x180/1B2A4A/c9a96e?text=D">
+</head>
+<body>
+
+    <!-- Age Gate -->
+    <div class="age-gate" id="ageGate">
+        <div class="age-gate__inner">
+            <img src="https://delta.co.zw/wp-content/uploads/2024/05/deltalogo.png" alt="Delta Corporation" class="age-gate__logo">
+            <h2 class="age-gate__title">Are You Of Legal Drinking Age?</h2>
+            <p class="age-gate__text">You must be of legal drinking age in your country to enter this site.</p>
+            <div class="age-gate__actions">
+                <button class="btn btn--primary" id="ageEnter">Yes, I Am</button>
+                <button class="btn btn--outline" id="ageExit">No, I'm Not</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar__inner container--wide">
+            <a href="home.html" class="navbar__logo">
+                <img src="https://delta.co.zw/wp-content/uploads/2024/06/Delta-Logo1.png" alt="Delta Corporation" class="navbar__logo-img">
+            </a>
+            <ul class="navbar__links">
+                <li><a href="home.html" class="navbar__link">Home</a></li>
+                <li><a href="brands.html" class="navbar__link">Brands</a></li>
+                <li><a href="heritage.html" class="navbar__link">Heritage</a></li>
+                <li><a href="experience.html" class="navbar__link active">Experience</a></li>
+                <li><a href="recipes.html" class="navbar__link">Recipes</a></li>
+                <li><a href="gallery.html" class="navbar__link">Gallery</a></li>
+                <li><a href="contact.html" class="navbar__link">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn--primary navbar__cta">Get in Touch</a>
+            <span class="navbar__age">18+</span>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="home.html" class="mobile-nav__link">Home</a>
+        <a href="brands.html" class="mobile-nav__link">Brands</a>
+        <a href="heritage.html" class="mobile-nav__link">Heritage</a>
+        <a href="experience.html" class="mobile-nav__link active">Experience</a>
+        <a href="recipes.html" class="mobile-nav__link">Recipes</a>
+        <a href="gallery.html" class="mobile-nav__link">Gallery</a>
+        <a href="contact.html" class="mobile-nav__link">Contact</a>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero__bg">
+            <img src="https://placehold.co/1920x1080/1B2A4A/c9a96e?text=Delta+brewing" alt="Delta brewing experience" loading="eager" width="1920" height="1080">
+            <div class="page-hero__overlay"></div>
+        </div>
+        <div class="page-hero__content container">
+            <p class="page-hero__eyebrow reveal">The Process</p>
+            <h1 class="page-hero__title reveal">From Grain to <em>Glass</em></h1>
+            <p class="page-hero__subtitle reveal">Every bottle carries the spirit of over a century of Zimbabwean craftsmanship and community.</p>
+            <div class="page-hero__actions reveal">
+                <a href="#process" class="btn btn--primary">See the Process <i class="fas fa-arrow-right"></i></a>
+                <a href="#sustainability" class="btn btn--outline">Sustainability</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- 1. Brewing Philosophy -->
+        <section class="experience" id="philosophy">
+            <div class="container">
+                <div class="experience__grid">
+                    <div class="experience__visual reveal-left">
+                        <img class="experience__img" src="https://placehold.co/700x875/1B2A4A/c9a96e?text=Brewing+Process" alt="Delta brewing process" loading="lazy">
+                        <div class="experience__badge">
+                            <span class="experience__badge-number">126+</span>
+                            <span class="experience__badge-label">Years of Heritage</span>
+                        </div>
+                    </div>
+                    <div class="experience__content reveal-right">
+                        <span class="section-eyebrow">Philosophy</span>
+                        <h2 class="section-title section-title--large">Crafted With<br>Purpose</h2>
+                        <div class="gold-line"></div>
+                        <p class="section-subtitle">Delta's integrated approach to beverage production is rooted in local agriculture and world-class engineering. We grow our own barley, sorghum, and maize — farming over 115,000 tons of raw ingredients annually across Zimbabwe. Our state-of-the-art brewing facilities combine heritage techniques with modern precision, and our cold chain distribution network delivers freshness to over 3,000 outlets every single day.</p>
+                        <div class="experience__features">
+                            <div class="experience__feature">
+                                <div class="experience__feature-icon"><i class="fas fa-seedling"></i></div>
+                                <div>
+                                    <h4>Locally Grown</h4>
+                                    <p>Barley, sorghum, and maize sourced directly from Zimbabwean farms across all provinces.</p>
+                                </div>
+                            </div>
+                            <div class="experience__feature">
+                                <div class="experience__feature-icon"><i class="fas fa-industry"></i></div>
+                                <div>
+                                    <h4>Modern Brewing</h4>
+                                    <p>Cutting-edge technology paired with time-honoured recipes for consistent quality.</p>
+                                </div>
+                            </div>
+                            <div class="experience__feature">
+                                <div class="experience__feature-icon"><i class="fas fa-truck-fast"></i></div>
+                                <div>
+                                    <h4>Cold Chain Distribution</h4>
+                                    <p>Refrigerated fleet ensuring every product arrives at peak freshness and flavour.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Three-Step Process -->
+        <section class="collection" id="process">
+            <div class="container">
+                <div class="collection__header reveal">
+                    <span class="section-eyebrow">From Grain to Glass</span>
+                    <h2 class="section-title section-title--large">The Journey of<br>Every Bottle</h2>
+                    <div class="gold-line gold-line--center"></div>
+                    <p class="section-subtitle">Three pillars define our production process — from the fields of Zimbabwe to the hands of our consumers.</p>
+                </div>
+            </div>
+            <div class="container--wide">
+                <div class="experience__grid reveal-stagger" style="grid-template-columns: repeat(3, 1fr); gap: 24px;">
+                    <!-- 01 - Sourcing -->
+                        <div style="position:relative; overflow:hidden; border-radius: var(--radius-md); background: var(--white); border: 1px solid var(--border-light); transition: all var(--transition); box-shadow: var(--shadow-sm);">
+                        <img src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Locally+Sourced" alt="Locally sourced barley fields" loading="lazy" style="width:100%; aspect-ratio:3/4; object-fit:cover;">
+                        <div style="position:absolute; inset:0; background: linear-gradient(180deg, transparent 30%, rgba(15,27,51,0.95) 100%); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+                            <span class="section-eyebrow" style="margin-bottom:4px;">01 — Sourcing</span>
+                            <h3 class="section-title" style="font-size:1.3rem; margin-bottom:8px; color: var(--white);">Locally Sourced Ingredients</h3>
+                            <div class="gold-line" style="margin: 8px 0 12px;"></div>
+                            <p style="font-size:0.85rem; font-weight:300; color: var(--white-80); line-height:1.7;">35,000 tons of barley, 20,000 tons of sorghum, and 60,000 tons of maize annually from 11,500+ farming households across Zimbabwe.</p>
+                        </div>
+                    </div>
+                    <!-- 02 - Brewing -->
+                    <div style="position:relative; overflow:hidden; border-radius: var(--radius-md); background: var(--white); border: 1px solid var(--border-light); transition: all var(--transition); box-shadow: var(--shadow-sm);">
+                        <img src="https://placehold.co/600x800/1B2A4A/c9a96e?text=State-of-Art+Brewing" alt="State-of-the-art brewing facility" loading="lazy" style="width:100%; aspect-ratio:3/4; object-fit:cover;">
+                        <div style="position:absolute; inset:0; background: linear-gradient(180deg, transparent 30%, rgba(15,27,51,0.95) 100%); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+                            <span class="section-eyebrow" style="margin-bottom:4px;">02 — Brewing</span>
+                            <h3 class="section-title" style="font-size:1.3rem; margin-bottom:8px; color: var(--white);">State-of-the-Art Facilities</h3>
+                            <div class="gold-line" style="margin: 8px 0 12px;"></div>
+                            <p style="font-size:0.85rem; font-weight:300; color: var(--white-80); line-height:1.7;">USD 169M+ invested since 2017 in modern brewing, bottling, and canning lines across our Harare, Chitungwiza, Bulawayo, and Mutare facilities.</p>
+                        </div>
+                    </div>
+                    <!-- 03 - Distribution -->
+                    <div style="position:relative; overflow:hidden; border-radius: var(--radius-md); background: var(--white); border: 1px solid var(--border-light); transition: all var(--transition); box-shadow: var(--shadow-sm);">
+                        <img src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Cold+Chain" alt="Cold chain distribution warehouse" loading="lazy" style="width:100%; aspect-ratio:3/4; object-fit:cover;">
+                        <div style="position:absolute; inset:0; background: linear-gradient(180deg, transparent 30%, rgba(15,27,51,0.95) 100%); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+                            <span class="section-eyebrow" style="margin-bottom:4px;">03 — Distribution</span>
+                            <h3 class="section-title" style="font-size:1.3rem; margin-bottom:8px; color: var(--white);">Cold Chain Excellence</h3>
+                            <div class="gold-line" style="margin: 8px 0 12px;"></div>
+                            <p style="font-size:0.85rem; font-weight:300; color: var(--white-80); line-height:1.7;">Over 3,000 direct outlet deliveries daily, supported by 43 depots and a fleet of over 300 refrigerated vehicles.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Investment Stats -->
+        <section style="padding:100px 0; background: var(--black-deep); position:relative;" id="stats">
+            <div style="position:absolute; top:0; left:0; right:0; height:1px; background: linear-gradient(90deg, transparent, var(--border-light), transparent);"></div>
+            <div style="position:absolute; bottom:0; left:0; right:0; height:1px; background: linear-gradient(90deg, transparent, var(--border-light), transparent);"></div>
+            <div class="container">
+                <div class="reveal" style="text-align:center; margin-bottom:60px;">
+                    <span class="section-eyebrow">By the Numbers</span>
+                    <h2 class="section-title section-title--large">Our Impact</h2>
+                    <div class="gold-line gold-line--center"></div>
+                </div>
+                <div class="reveal-stagger" style="display:grid; grid-template-columns: repeat(4, 1fr); gap:24px;">
+                    <div style="text-align:center; padding:48px 24px; background: var(--white); border:1px solid var(--border-light); border-radius: var(--radius-md); transition: all var(--transition);">
+                        <span style="font-family: var(--font-display); font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight:400; color: var(--gold); display:block; line-height:1;">USD 169M+</span>
+                        <div class="gold-line gold-line--center" style="margin:16px auto;"></div>
+                        <span style="font-family: var(--font-heading); font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:0.2em; color: var(--text-secondary);">Capital Invested</span>
+                    </div>
+                    <div style="text-align:center; padding:48px 24px; background: var(--white); border:1px solid var(--border-light); border-radius: var(--radius-md); transition: all var(--transition);">
+                        <span style="font-family: var(--font-display); font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight:400; color: var(--gold); display:block; line-height:1;">11,500+</span>
+                        <div class="gold-line gold-line--center" style="margin:16px auto;"></div>
+                        <span style="font-family: var(--font-heading); font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:0.2em; color: var(--text-secondary);">Farming Households</span>
+                    </div>
+                    <div style="text-align:center; padding:48px 24px; background: var(--white); border:1px solid var(--border-light); border-radius: var(--radius-md); transition: all var(--transition);">
+                        <span style="font-family: var(--font-display); font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight:400; color: var(--gold); display:block; line-height:1;">3,000+</span>
+                        <div class="gold-line gold-line--center" style="margin:16px auto;"></div>
+                        <span style="font-family: var(--font-heading); font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:0.2em; color: var(--text-secondary);">Daily Deliveries</span>
+                    </div>
+                    <div style="text-align:center; padding:48px 24px; background: var(--white); border:1px solid var(--border-light); border-radius: var(--radius-md); transition: all var(--transition);">
+                        <span style="font-family: var(--font-display); font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight:400; color: var(--gold); display:block; line-height:1;">300+</span>
+                        <div class="gold-line gold-line--center" style="margin:16px auto;"></div>
+                        <span style="font-family: var(--font-heading); font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:0.2em; color: var(--text-secondary);">Distribution Vehicles</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Sustainability -->
+        <section class="experience" id="sustainability" style="background: var(--gray-50);">
+            <div class="container">
+                <div class="experience__grid">
+                    <div class="experience__content reveal-left">
+                        <span class="section-eyebrow">Sustainability</span>
+                        <h2 class="section-title section-title--large">People. Planet.<br>Profit.</h2>
+                        <div class="gold-line"></div>
+                        <p class="section-subtitle">Delta is committed to building a sustainable future for Zimbabwe through integrated environmental stewardship, social investment, and responsible business practices.</p>
+                        <div class="experience__features">
+                            <div class="experience__feature">
+                                <div class="experience__feature-icon"><i class="fas fa-users"></i></div>
+                                <div>
+                                    <h4>People</h4>
+                                    <p>Skills development programmes, youth empowerment, and gender equality initiatives across our operations and supply chain — investing in the next generation of Zimbabwean talent.</p>
+                                </div>
+                            </div>
+                            <div class="experience__feature">
+                                <div class="experience__feature-icon"><i class="fas fa-leaf"></i></div>
+                                <div>
+                                    <h4>Planet</h4>
+                                    <p>Water stewardship, carbon footprint reduction, and sustainable packaging goals. Our target is net-zero carbon emissions across all facilities by 2035.</p>
+                                </div>
+                            </div>
+                            <div class="experience__feature">
+                                <div class="experience__feature-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                                <div>
+                                    <h4>Profit with Purpose</h4>
+                                    <p>Community investment through education, healthcare, and infrastructure. Every bottle sold contributes to the growth of the communities we serve.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience__visual reveal-right">
+                        <img class="experience__img" src="https://placehold.co/700x875/1B2A4A/c9a96e?text=Sustainability" alt="Delta sustainability initiatives" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Full Bleed CTA -->
+        <section class="cta-full">
+            <div class="cta-full__bg">
+                <img src="https://placehold.co/1920x800/1B2A4A/c9a96e?text=Experience+Delta" alt="Experience Delta" loading="lazy">
+            </div>
+            <div class="cta-full__overlay"></div>
+            <div class="cta-full__content reveal">
+                <span class="section-eyebrow">Visit Us</span>
+                <h2 class="section-title section-title--large">Experience Delta</h2>
+                <p class="section-subtitle" style="margin: 16px auto 40px;">Visit our facilities, taste our brews, and discover why Delta is Zimbabwe's beverage legacy.</p>
+                <a href="contact.html" class="btn btn--primary">Get in Touch <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <!-- 6. Newsletter -->
+        <section class="newsletter" id="contact">
+            <div class="container--narrow">
+                <div class="reveal">
+                    <span class="section-eyebrow" style="text-align:center; display:block;">Stay Connected</span>
+                    <h2 class="section-title" style="text-align:center;">Join the Legacy</h2>
+                    <div class="gold-line gold-line--center"></div>
+                    <p class="section-subtitle" style="text-align:center; margin: 0 auto;">Register to receive the latest news, events, and stories from Delta Corporation Zimbabwe.</p>
+                    <form class="newsletter__form" id="newsletterForm">
+                        <input type="email" class="newsletter__input" placeholder="Enter your email address" required aria-label="Email address">
+                        <button type="submit" class="newsletter__submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                    <div class="newsletter__success" id="newsletterSuccess">
+                        <i class="fas fa-check-circle"></i> Thank you for subscribing.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="https://delta.co.zw/wp-content/uploads/2024/06/Delta-Logo1-gold.png" alt="Delta Corporation" class="navbar__logo-img" style="height:32px; margin-bottom:1.5rem;">
+          <p>Delta Corporation Limited is an integrated beverage company with a diverse portfolio of local and international brands. The future is in our brands.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/deltacorpinthecommunity" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com/deltacorpzim" aria-label="Twitter" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/channel/UCU0TE7qocuJbGeyqLD6CJ_A" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.linkedin.com/company/delta-beverages-pvt-ltd" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="heritage.html">Heritage</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Investors</h4>
+          <ul>
+            <li><a href="#">Corporate Governance</a></li>
+            <li><a href="#">Annual Report 2025</a></li>
+            <li><a href="#">Annual Report 2024</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Sable House, Borrowdale, Harare</li>
+            <li><i class="fas fa-phone"></i> +263-4-883865</li>
+            <li><i class="fas fa-envelope"></i> info@delta.co.zw</li>
+            <li><i class="fas fa-globe"></i> <a href="https://delta.co.zw" target="_blank" rel="noopener">delta.co.zw</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Delta Corporation Limited. All rights reserved.</p>
+        <p><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose"><i class="fas fa-times"></i></button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="Preview">
+  </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

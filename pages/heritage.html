@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Heritage - Delta Corporation Zimbabwe</title>
+    <meta name="description" content="Discover the rich history of Delta Corporation Zimbabwe — from the first brew in 1898 to a billion-dollar regional powerhouse.">
+    <meta name="theme-color" content="#1B2A4A">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Delta Heritage">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Our Heritage - Delta Corporation Zimbabwe">
+    <meta property="og:description" content="From the first brew in 1898 to a billion-dollar regional powerhouse, Delta Corporation's story is Zimbabwe's story.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://placehold.co/32x32/1B2A4A/c9a96e?text=D">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://placehold.co/192x192/1B2A4A/c9a96e?text=D">
+    <link rel="apple-touch-icon" href="https://placehold.co/180x180/1B2A4A/c9a96e?text=D">
+</head>
+<body>
+
+    <!-- Age Gate -->
+    <div class="age-gate" id="ageGate">
+        <div class="age-gate__inner">
+            <img src="https://delta.co.zw/wp-content/uploads/2024/05/deltalogo.png" alt="Delta Corporation" class="age-gate__logo">
+            <h2 class="age-gate__title">Are You Of Legal Drinking Age?</h2>
+            <p class="age-gate__text">You must be of legal drinking age in your country to enter this site.</p>
+            <div class="age-gate__actions">
+                <button class="btn btn--primary" id="ageEnter">Yes, I Am</button>
+                <button class="btn btn--outline" id="ageExit">No, I'm Not</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar__inner container--wide">
+            <a href="home.html" class="navbar__logo">
+                <img src="https://delta.co.zw/wp-content/uploads/2024/06/Delta-Logo1.png" alt="Delta Corporation" class="navbar__logo-img">
+            </a>
+            <ul class="navbar__links">
+                <li><a href="home.html" class="navbar__link">Home</a></li>
+                <li><a href="brands.html" class="navbar__link">Brands</a></li>
+                <li><a href="heritage.html" class="navbar__link active">Heritage</a></li>
+                <li><a href="experience.html" class="navbar__link">Experience</a></li>
+                <li><a href="recipes.html" class="navbar__link">Recipes</a></li>
+                <li><a href="gallery.html" class="navbar__link">Gallery</a></li>
+                <li><a href="contact.html" class="navbar__link">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn--primary navbar__cta">Get in Touch</a>
+            <span class="navbar__age">18+</span>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="home.html" class="mobile-nav__link">Home</a>
+        <a href="brands.html" class="mobile-nav__link">Brands</a>
+        <a href="heritage.html" class="mobile-nav__link">Heritage</a>
+        <a href="experience.html" class="mobile-nav__link">Experience</a>
+        <a href="recipes.html" class="mobile-nav__link">Recipes</a>
+        <a href="gallery.html" class="mobile-nav__link">Gallery</a>
+        <a href="contact.html" class="mobile-nav__link">Contact</a>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero__bg">
+            <img src="https://placehold.co/1920x1080/1B2A4A/c9a96e?text=Delta+heritage" alt="Delta heritage" loading="eager" width="1920" height="1080">
+            <div class="page-hero__overlay"></div>
+        </div>
+        <div class="page-hero__content container">
+            <p class="page-hero__eyebrow reveal">OUR STORY</p>
+            <h1 class="page-hero__title reveal">A Legacy of<br><em>Excellence</em></h1>
+            <p class="page-hero__subtitle reveal">From the first brew in 1898 to a billion-dollar regional powerhouse, Delta Corporation's story is Zimbabwe's story.</p>
+            <div class="page-hero__actions reveal">
+                <a href="#founding" class="btn btn--primary">Discover Our Story <i class="fas fa-arrow-right"></i></a>
+                <a href="#timeline" class="btn btn--outline">Timeline</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- Founding Story -->
+        <section class="experience" id="founding">
+            <div class="container">
+                <div class="experience__grid">
+                    <div class="experience__visual reveal-left">
+                        <img class="experience__img" src="https://placehold.co/700x875/1B2A4A/c9a96e?text=Delta+founding" alt="Delta founding" loading="lazy">
+                        <div class="experience__badge">
+                            <span class="experience__badge-number">1898</span>
+                            <span class="experience__badge-label">Founded</span>
+                        </div>
+                    </div>
+                    <div class="experience__content reveal-right">
+                        <span class="section-eyebrow">THE BEGINNING</span>
+                        <h2 class="section-title section-title--large">Born from<br>the Land</h2>
+                        <div class="gold-line"></div>
+                        <p class="section-subtitle">Delta Corporation was established as Zimbabwe's inaugural brewery in 1898, growing from a single brewery into an integrated total beverage business that touches every corner of the nation. Today, we sustainably source 35,000 tons of barley, 20,000 tons of sorghum, and 60,000 tons of maize annually from over 11,500 local farming households — rooted in Zimbabwe's soil, committed to its future.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Full Heritage Timeline -->
+        <section class="heritage" id="timeline">
+            <div class="container">
+                <div class="heritage__header reveal">
+                    <span class="section-eyebrow">Through the Decades</span>
+                    <h2 class="section-title section-title--large">Our Journey</h2>
+                    <div class="gold-line gold-line--center"></div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="heritage__timeline">
+                    <div class="heritage__event reveal">
+                        <div class="heritage__event-content">
+                            <h3 class="heritage__event-title">The First Brew</h3>
+                            <p class="heritage__event-text">Delta Corporation established, beginning a legacy of Zimbabwean brewing excellence that would span over a century.</p>
+                        </div>
+                        <div class="heritage__event-year">1898</div>
+                        <div></div>
+                    </div>
+                    <div class="heritage__event reveal">
+                        <div></div>
+                        <div class="heritage__event-year">1957</div>
+                        <div class="heritage__event-content">
+                            <h3 class="heritage__event-title">The Chibuku Era</h3>
+                            <p class="heritage__event-text">Introduction of Chibuku, Africa's iconic opaque sorghum beer, becoming synonymous with community and celebration across the continent.</p>
+                        </div>
+                    </div>
+                    <div class="heritage__event reveal">
+                        <div class="heritage__event-content">
+                            <h3 class="heritage__event-title">Castle Lager Rising</h3>
+                            <p class="heritage__event-text">Castle Lager cemented its position as Zimbabwe's most beloved premium lager, becoming the undisputed king of social gatherings.</p>
+                        </div>
+                        <div class="heritage__event-year">1988</div>
+                        <div></div>
+                    </div>
+                    <div class="heritage__event reveal">
+                        <div></div>
+                        <div class="heritage__event-year">2000s</div>
+                        <div class="heritage__event-content">
+                            <h3 class="heritage__event-title">Regional Expansion</h3>
+                            <p class="heritage__event-text">Operations expanded across Zimbabwe, Zambia, and South Africa, establishing Delta as a leading beverage player in Southern Africa.</p>
+                        </div>
+                    </div>
+                    <div class="heritage__event reveal">
+                        <div class="heritage__event-content">
+                            <h3 class="heritage__event-title">Modernization Drive</h3>
+                            <p class="heritage__event-text">USD 169M+ invested in state-of-the-art manufacturing, bottling, and distribution infrastructure to serve a growing Zimbabwe.</p>
+                        </div>
+                        <div class="heritage__event-year">2017</div>
+                        <div></div>
+                    </div>
+                    <div class="heritage__event reveal">
+                        <div></div>
+                        <div class="heritage__event-year">2020</div>
+                        <div class="heritage__event-content">
+                            <h3 class="heritage__event-title">Digital Transformation</h3>
+                            <p class="heritage__event-text">Embracing e-commerce and digital consumer engagement, pioneering new ways to connect with customers across the region.</p>
+                        </div>
+                    </div>
+                    <div class="heritage__event reveal">
+                        <div class="heritage__event-content">
+                            <h3 class="heritage__event-title">Schweppes Acquisition</h3>
+                            <p class="heritage__event-text">Acquisition of Schweppes Holdings Africa, expanding the sparkling beverage portfolio and strengthening market leadership.</p>
+                        </div>
+                        <div class="heritage__event-year">2024</div>
+                        <div></div>
+                    </div>
+                    <div class="heritage__event reveal">
+                        <div></div>
+                        <div class="heritage__event-year">2025</div>
+                        <div class="heritage__event-content">
+                            <h3 class="heritage__event-title">Regional Powerhouse</h3>
+                            <p class="heritage__event-text">USD 35M Bulawayo brewery investment, trajectory toward billion-dollar annual revenue — a true Southern African powerhouse.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Full Bleed CTA -->
+        <section class="cta-full">
+            <div class="cta-full__bg">
+                <img src="https://placehold.co/1920x800/1B2A4A/c9a96e?text=Our+People" alt="Our people" loading="lazy">
+            </div>
+            <div class="cta-full__overlay"></div>
+            <div class="cta-full__content reveal">
+                <span class="section-eyebrow">Our Promise</span>
+                <h2 class="section-title section-title--large">Our People,<br>Our Purpose</h2>
+                <p class="section-subtitle" style="margin: 16px auto 40px;">Delta Corporation employs thousands across Zimbabwe, Zambia, and South Africa, supporting over 11,500 farming households.</p>
+                <a href="experience.html" class="btn btn--primary">Experience Delta <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <!-- Brand Heritage Cards -->
+        <section class="collection" id="brands">
+            <div class="container">
+                <div class="collection__header reveal">
+                    <span class="section-eyebrow">Iconic Brands</span>
+                    <h2 class="section-title section-title--large">Brand Heritage</h2>
+                    <div class="gold-line gold-line--center"></div>
+                    <p class="section-subtitle">Each brand carries a story rooted in Zimbabwe's culture and traditions.</p>
+                </div>
+            </div>
+            <div class="collection__grid reveal-stagger">
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Castle+Lager" alt="Castle Lager" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Castle Lager</span>
+                        <span class="collection__item-desc">The King of Beers Since 1898</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Chibuku" alt="Chibuku" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Chibuku</span>
+                        <span class="collection__item-desc">Africa's Original Sorghum Beer</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Zambezi" alt="Zambezi" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Zambezi</span>
+                        <span class="collection__item-desc">Born from Zimbabwe's Wild Heart</span>
+                    </div>
+                </div>
+                <div class="collection__item">
+                    <img class="collection__item-img" src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Lion+Lager" alt="Lion Lager" loading="lazy">
+                    <div class="collection__item-overlay">
+                        <span class="collection__item-name">Lion Lager</span>
+                        <span class="collection__item-desc">The Pride of Zimbabwe</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter" id="newsletter">
+            <div class="container--narrow">
+                <div class="reveal">
+                    <span class="section-eyebrow" style="text-align:center; display:block;">Stay Connected</span>
+                    <h2 class="section-title" style="text-align:center;">Join the Legacy</h2>
+                    <div class="gold-line gold-line--center"></div>
+                    <p class="section-subtitle" style="text-align:center; margin: 0 auto;">Register to receive the latest news, events, and stories from Delta Corporation Zimbabwe.</p>
+                    <form class="newsletter__form" id="newsletterForm">
+                        <input type="email" class="newsletter__input" placeholder="Enter your email address" required aria-label="Email address">
+                        <button type="submit" class="newsletter__submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                    <div class="newsletter__success" id="newsletterSuccess">
+                        <i class="fas fa-check-circle"></i> Thank you for subscribing.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="https://delta.co.zw/wp-content/uploads/2024/06/Delta-Logo1-gold.png" alt="Delta Corporation" class="navbar__logo-img" style="height:32px; margin-bottom:1.5rem;">
+          <p>Delta Corporation Limited is an integrated beverage company with a diverse portfolio of local and international brands. The future is in our brands.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/deltacorpinthecommunity" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com/deltacorpzim" aria-label="Twitter" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/channel/UCU0TE7qocuJbGeyqLD6CJ_A" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.linkedin.com/company/delta-beverages-pvt-ltd" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="heritage.html">Heritage</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Investors</h4>
+          <ul>
+            <li><a href="#">Corporate Governance</a></li>
+            <li><a href="#">Annual Report 2025</a></li>
+            <li><a href="#">Annual Report 2024</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Sable House, Borrowdale, Harare</li>
+            <li><i class="fas fa-phone"></i> +263-4-883865</li>
+            <li><i class="fas fa-envelope"></i> info@delta.co.zw</li>
+            <li><i class="fas fa-globe"></i> <a href="https://delta.co.zw" target="_blank" rel="noopener">delta.co.zw</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Delta Corporation Limited. All rights reserved.</p>
+        <p><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose"><i class="fas fa-times"></i></button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="Preview">
+  </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

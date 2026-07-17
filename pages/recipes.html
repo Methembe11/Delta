@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signature Serves | Delta Corporation Zimbabwe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://placehold.co/32x32/1B2A4A/c9a96e?text=D">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://placehold.co/192x192/1B2A4A/c9a96e?text=D">
+    <link rel="apple-touch-icon" href="https://placehold.co/180x180/1B2A4A/c9a96e?text=D">
+</head>
+<body>
+  <!-- Age Gate -->
+  <div class="age-gate" id="ageGate">
+    <div class="age-gate__inner">
+      <img src="https://delta.co.zw/wp-content/uploads/2024/05/deltalogo.png" alt="Delta Corporation" class="age-gate__logo">
+      <h2 class="age-gate__title">Are You Of Legal Drinking Age?</h2>
+      <p class="age-gate__text">You must be of legal drinking age in your country to enter this site.</p>
+      <div class="age-gate__actions">
+        <button class="btn btn--primary" id="ageYes">Yes, I Am</button>
+        <button class="btn btn--outline" id="ageNo">No, I'm Not</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner container--wide">
+      <a href="home.html" class="navbar__logo">
+        <img src="https://delta.co.zw/wp-content/uploads/2024/06/Delta-Logo1.png" alt="Delta Corporation" class="navbar__logo-img">
+      </a>
+      <ul class="navbar__links">
+        <li><a href="home.html" class="navbar__link">Home</a></li>
+        <li><a href="brands.html" class="navbar__link">Brands</a></li>
+        <li><a href="heritage.html" class="navbar__link">Heritage</a></li>
+        <li><a href="experience.html" class="navbar__link">Experience</a></li>
+        <li><a href="recipes.html" class="navbar__link active">Recipes</a></li>
+        <li><a href="gallery.html" class="navbar__link">Gallery</a></li>
+        <li><a href="contact.html" class="navbar__link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn--primary navbar__cta">Get in Touch</a>
+      <span class="navbar__age">18+</span>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="home.html" class="mobile-nav__link">Home</a>
+    <a href="brands.html" class="mobile-nav__link">Brands</a>
+    <a href="heritage.html" class="mobile-nav__link">Heritage</a>
+    <a href="experience.html" class="mobile-nav__link">Experience</a>
+    <a href="recipes.html" class="mobile-nav__link active">Recipes</a>
+    <a href="gallery.html" class="mobile-nav__link">Gallery</a>
+    <a href="contact.html" class="mobile-nav__link">Contact</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero__bg">
+      <img src="https://placehold.co/1920x1080/1B2A4A/c9a96e?text=Signature+Serves" alt="Signature Serves" width="1920" height="1080">
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="page-hero__content container">
+      <p class="page-hero__eyebrow reveal">SERVE &amp; ENJOY</p>
+      <h1 class="page-hero__title reveal">Signature <em>Serves</em></h1>
+      <p class="page-hero__subtitle reveal">Classic pairings and refreshing cocktails featuring Delta's finest brands.</p>
+    </div>
+  </section>
+
+    <!-- Signature Serves Grid -->
+    <section class="cocktails section" id="signatureServes">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__eyebrow">SIGNATURE SERVES</span>
+                <h2 class="section__title">Iconic Zimbabwean Pairings</h2>
+            </div>
+            <div class="cocktails__grid">
+                <!-- Card 1 -->
+                <article class="cocktail-card">
+                    <div class="cocktail-card__image-wrap">
+                        <img src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Castle+and+Cola" alt="Castle and Cola" class="cocktail-card__image">
+                        <div class="cocktail-card__overlay">
+                            <div class="cocktail-card__tag">SIGNATURE SERVE</div>
+                        </div>
+                    </div>
+                    <div class="cocktail-card__content">
+                        <h3 class="cocktail-card__title">Castle &amp; Cola</h3>
+                        <p class="cocktail-card__text">The quintessential Zimbabwean pairing. Crisp Castle Lager meets classic cola for effortless refreshment.</p>
+                        <a href="#" class="cocktail-card__link">
+                            View Recipe <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <!-- Card 2 -->
+                <article class="cocktail-card">
+                    <div class="cocktail-card__image-wrap">
+                        <img src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Golden+Sunset" alt="Golden Sunset" class="cocktail-card__image">
+                        <div class="cocktail-card__overlay">
+                            <div class="cocktail-card__tag">LONG DRINK</div>
+                        </div>
+                    </div>
+                    <div class="cocktail-card__content">
+                        <h3 class="cocktail-card__title">Golden Sunset</h3>
+                        <p class="cocktail-card__text">Golden Pilsener with a twist of citrus and a dash of passion fruit. Light, refreshing, golden.</p>
+                        <a href="#" class="cocktail-card__link">
+                            View Recipe <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <!-- Card 3 -->
+                <article class="cocktail-card">
+                    <div class="cocktail-card__image-wrap">
+                        <img src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Zambezi+Cooler" alt="Zambezi Cooler" class="cocktail-card__image">
+                        <div class="cocktail-card__overlay">
+                            <div class="cocktail-card__tag">REFRESHING</div>
+                        </div>
+                    </div>
+                    <div class="cocktail-card__content">
+                        <h3 class="cocktail-card__title">Zambezi Cooler</h3>
+                        <p class="cocktail-card__text">Zambezi Lager, fresh lime, and soda water. The ultimate Zimbabwean cooler for hot afternoons.</p>
+                        <a href="#" class="cocktail-card__link">
+                            View Recipe <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beer Cocktails Section -->
+    <section class="collection section" id="beerCocktails">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__eyebrow">BEER COCKTAILS</span>
+                <h2 class="section__title">Mix It Up</h2>
+            </div>
+            <div class="collection__grid">
+                <!-- Cocktail 1 -->
+                <article class="collection__item">
+                    <div class="collection__image-wrap">
+                        <img src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Castle+Shandy" alt="Castle Shandy" class="collection__image">
+                        <div class="collection__overlay">
+                            <div class="collection__overlay-content">
+                                <span class="collection__tag">MIXED DRINK</span>
+                                <h3 class="collection__title">Castle Shandy</h3>
+                                <p class="collection__text">Castle Lager mixed with lemonade. Refreshing and citrusy. Ratio: 60/40.</p>
+                                <div class="collection__ratio">
+                                    <span class="collection__ratio-label">Ratio</span>
+                                    <span class="collection__ratio-value">60 / 40</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <!-- Cocktail 2 -->
+                <article class="collection__item">
+                    <div class="collection__image-wrap">
+                        <img src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Chibuku+Punch" alt="Chibuku Punch" class="collection__image">
+                        <div class="collection__overlay">
+                            <div class="collection__overlay-content">
+                                <span class="collection__tag">AFRICAN BLEND</span>
+                                <h3 class="collection__title">Chibuku Punch</h3>
+                                <p class="collection__text">Chibuku sorghum beer blended with tropical fruit juice. A uniquely African experience.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <!-- Cocktail 3 -->
+                <article class="collection__item">
+                    <div class="collection__image-wrap">
+                        <img src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Castle+Milk+Stout+Float" alt="Castle Milk Stout Float" class="collection__image">
+                        <div class="collection__overlay">
+                            <div class="collection__overlay-content">
+                                <span class="collection__tag">DESSERT DRINK</span>
+                                <h3 class="collection__title">Castle Milk Stout Float</h3>
+                                <p class="collection__text">Castle Milk Stout over vanilla ice cream. Dessert in a glass.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <!-- Cocktail 4 -->
+                <article class="collection__item">
+                    <div class="collection__image-wrap">
+                        <img src="https://placehold.co/600x800/1B2A4A/c9a96e?text=Sprite+Mojito+Twist" alt="Sprite Mojito Twist" class="collection__image">
+                        <div class="collection__overlay">
+                            <div class="collection__overlay-content">
+                                <span class="collection__tag">NON-ALCOHOLIC</span>
+                                <h3 class="collection__title">Sprite Mojito Twist</h3>
+                                <p class="collection__text">Sprite, fresh mint, lime, and crushed ice. Non-alcoholic refreshment.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serving Tips Section -->
+    <section class="experience section" id="servingGuide">
+        <div class="container">
+            <div class="experience__grid">
+                <div class="experience__image-col">
+                    <div class="experience__image-wrap">
+                        <img src="https://placehold.co/700x875/1B2A4A/c9a96e?text=Perfect+Pour" alt="The Perfect Pour" class="experience__image">
+                    </div>
+                </div>
+                <div class="experience__content-col">
+                    <span class="section__eyebrow">SERVING GUIDE</span>
+                    <h2 class="experience__title">The Perfect Pour</h2>
+                    <p class="experience__subtitle">Master the art of serving with these essential tips from our master brewers.</p>
+
+                    <div class="experience__tips">
+                        <div class="experience__tip">
+                            <div class="experience__tip-icon">
+                                <i class="fas fa-wine-glass"></i>
+                            </div>
+                            <div class="experience__tip-content">
+                                <h4 class="experience__tip-title">Glassware</h4>
+                                <p class="experience__tip-text">Always use a clean, chilled glass. The right glass enhances the drinking experience.</p>
+                            </div>
+                        </div>
+                        <div class="experience__tip">
+                            <div class="experience__tip-icon">
+                                <i class="fas fa-thermometer-half"></i>
+                            </div>
+                            <div class="experience__tip-content">
+                                <h4 class="experience__tip-title">Temperature</h4>
+                                <p class="experience__tip-text">Lagers at 3&ndash;5&deg;C, Stouts at 7&ndash;10&deg;C. Too cold masks the flavour.</p>
+                            </div>
+                        </div>
+                        <div class="experience__tip">
+                            <div class="experience__tip-icon">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                            <div class="experience__tip-content">
+                                <h4 class="experience__tip-title">Freshness</h4>
+                                <p class="experience__tip-text">Best enjoyed fresh. Check the date on every bottle.</p>
+                            </div>
+                        </div>
+                        <div class="experience__tip">
+                            <div class="experience__tip-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div class="experience__tip-content">
+                                <h4 class="experience__tip-title">Pairing</h4>
+                                <p class="experience__tip-text">Castle pairs with braai, Chibuku with sadza, Zambezi with seafood.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="newsletter">
+        <div class="container container--narrow">
+            <p class="section-eyebrow reveal">STAY CONNECTED</p>
+            <h2 class="section-title reveal">Join the Delta Community</h2>
+            <div class="gold-line gold-line--center reveal"></div>
+            <p class="section-subtitle reveal">Be the first to know about new products, exclusive events, and special offers from Delta Corporation Zimbabwe.</p>
+            <form class="newsletter__form reveal" id="newsletterForm">
+                <input type="email" class="newsletter__input" placeholder="Enter your email address" required>
+                <button type="submit" class="newsletter__submit"><i class="fas fa-paper-plane"></i> Subscribe</button>
+            </form>
+            <div class="newsletter__success" id="newsletterSuccess">
+                <i class="fas fa-check-circle"></i> Thank you for subscribing!
+            </div>
+        </div>
+    </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="https://delta.co.zw/wp-content/uploads/2024/06/Delta-Logo1-gold.png" alt="Delta Corporation" class="navbar__logo-img" style="height:32px; margin-bottom:1.5rem;">
+          <p>Delta Corporation Limited is an integrated beverage company with a diverse portfolio of local and international brands. The future is in our brands.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/deltacorpinthecommunity" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com/deltacorpzim" aria-label="Twitter" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/channel/UCU0TE7qocuJbGeyqLD6CJ_A" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.linkedin.com/company/delta-beverages-pvt-ltd" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="heritage.html">Heritage</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Investors</h4>
+          <ul>
+            <li><a href="#">Corporate Governance</a></li>
+            <li><a href="#">Annual Report 2025</a></li>
+            <li><a href="#">Annual Report 2024</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Sable House, Borrowdale, Harare</li>
+            <li><i class="fas fa-phone"></i> +263-4-883865</li>
+            <li><i class="fas fa-envelope"></i> info@delta.co.zw</li>
+            <li><i class="fas fa-globe"></i> <a href="https://delta.co.zw" target="_blank" rel="noopener">delta.co.zw</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Delta Corporation Limited. All rights reserved.</p>
+        <p><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose"><i class="fas fa-times"></i></button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="Preview">
+  </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
